@@ -21,6 +21,13 @@ machine. Everything here is reachable over public HTTPS.
    platform. A video posted to multiple platforms must be built with
    cross-platform sources instead.
 
+## Curated music picks
+
+[`MUSIC.md`](MUSIC.md) lists 52 background-music picks by mood (meditation,
+happy/ukulele, corporate, tension, warm) from Mixkit and Pixabay, checked
+2026-12-18; Pixabay picks showed no Content ID shield at check time. The same
+picks are in `catalog.json` under `music_picks` for agents.
+
 ## Rules that keep a channel safe
 
 - Never use CC BY-NC material, BBC RemArc sounds, or unlicensed meme/movie
