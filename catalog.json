@@ -1,1 +1,191 @@
-{"name":"online-audio-sources","purpose":"Catalog nguon am thanh online cho cac Muse doc lap khong truy cap duoc may noi bo. Catalog chi chua link nguon goc + giay phep + cach tai; moi Muse tu tai tu nguon goc, tru nhom CC0 duoc phep dong goi/host lai.","rules":["Chi dung file trong video/san pham hoan chinh; khong phat hanh lai sound dang pack tru CC0/own.","Moi file dung phai ghi vao ASSETS.md cua du an: ten, nguon, link goc, giay phep, ngay tai, ghi nguon neu bat buoc.","Cam CC BY-NC, BBC RemArc, meme/nhac khong ro nguon cho video kiem tien/quang cao/app.","Nhac kho nen tang (TikTok CML/Meta/YouTube) chi dung trong dung nen tang do; video dang cheo dung nguon cheo nen tang.","Khong scraping hang loat Pixabay; tai tung file can dung, luu link + certificate neu co."],"sources":[{"access":"direct-zip-no-account","attribution_required":false,"commercial":true,"id":"kenney-cc0","kind":["sfx","jingle"],"license":"CC0","note":"Nhom duy nhat trong danh sach nay duoc dong goi kem skill/host lai thoai mai.","packs":[{"name":"UI Audio","page":"https://kenney.nl/assets/ui-audio"},{"name":"Interface Sounds","page":"https://kenney.nl/assets/interface-sounds"},{"name":"Impact Sounds","page":"https://kenney.nl/assets/impact-sounds"},{"name":"RPG Audio","page":"https://kenney.nl/assets/rpg-audio"},{"name":"Music Jingles","page":"https://kenney.nl/assets/music-jingles"},{"name":"Sci-fi Sounds","page":"https://kenney.nl/assets/sci-fi-sounds"}],"redistribute_files":true},{"access":"public-api","attribution_required":"cc0 no, by yes","commercial":"cc0/by only","endpoint":"https://api.openverse.org/v1/audio/?q={query}&license=cc0&format=json","id":"openverse-cc0","kind":["sfx","ambience","foley","music"],"license":"per-file, filter cc0 first, by only with attribution","note":"Anonymous rate limit thap (test 2026-12-18: 429); cache ket qua, doi chieu license o trang goc foreign_landing_url.","redistribute_files":"cc0 yes, by with attribution"},{"access":"direct-download-no-account","attribution_required":false,"commercial":true,"id":"opengameart-cc0","kind":["sfx","music"],"license":"per-asset; filter CC0","note":"Tranh CC BY-SA/GPL; kiem license tung file, khong tin ten collection.","redistribute_files":true},{"access":"direct-download-no-account","attribution_required":false,"commercial":true,"id":"mixkit","kind":["sfx","music"],"license":"Mixkit Free License","note":"Nhac cam CD/DVD/game/TV-radio. Moi Muse tu tai tu Mixkit, khong host lai file.","pages":["https://mixkit.co/free-sound-effects/","https://mixkit.co/free-stock-music/"],"redistribute_files":false},{"access":"download-per-file","attribution_required":false,"commercial":true,"id":"pixabay","kind":["sfx","music"],"license":"Pixabay Content License","note":"Tranh track Content ID icon khien cho YouTube; luu link file + certificate; cam scraping/standalone.","redistribute_files":false},{"access":"direct-zip-parts","archive":"https://sonniss.com/gameaudiogdc/","attribution_required":false,"commercial":true,"id":"sonniss-gdc","kind":["sfx","ambience","foley","cinematic"],"license":"Sonniss GameAudioGDC royalty-free","note":"Bundle 2026 7.47GB+; moi Muse tu tai tu Sonniss khi can, khong dong goi/host lai, cam train AI.","page":"https://gdc.sonniss.com/","redistribute_files":false},{"access":"download-pack-per-topic","attribution_required":false,"commercial":true,"id":"99sounds","kind":["sfx","ambience","foley","loops"],"license":"99Sounds royalty-free","license_page":"https://99sounds.org/license/","note":"Cam app noise/sleep-sound; moi Muse tu tai pack tu nguon goc.","redistribute_files":false},{"access":"github-raw + mcp","attribution_required":false,"commercial":"use in own videos per terms, rights not guaranteed","id":"editatlas","kind":["sfx"],"license":"no licence grant / no rights warranty per EditAtlas Terms 2026-12-02","note":"Tien de dat SFX len video; khong lam nguon duy nhat cho quang cao/client/app ban.","redistribute_files":false},{"access":"account-download-mp3-limited","attribution_required":true,"commercial":true,"id":"zapsplat-basic","kind":["sfx","music"],"license":"ZapSplat Standard License, Basic free","note":"Bat buoc ghi ZapSplat; chi dung khi thieu nguon khong ghi nguon.","redistribute_files":false},{"access":"in-platform","commercial":"within platform only","id":"platform-libraries","kind":["music","sfx"],"license":"platform-scoped only","note":"TikTok Commercial Music Library = TikTok only; Meta Sound Collection = Facebook/Instagram only; YouTube Audio Library = coi nhu YouTube only.","redistribute_files":false}],"updated":"2026-12-18","version":"0.1.0-seed"}
+{
+ "name": "online-audio-sources",
+ "purpose": "Catalog nguon am thanh online cho cac Muse doc lap khong truy cap duoc may noi bo. Catalog chi chua link nguon goc + giay phep + cach tai; moi Muse tu tai tu nguon goc, tru nhom CC0 duoc phep dong goi/host lai.",
+ "rules": [
+  "Chi dung file trong video/san pham hoan chinh; khong phat hanh lai sound dang pack tru CC0/own.",
+  "Moi file dung phai ghi vao ASSETS.md cua du an: ten, nguon, link goc, giay phep, ngay tai, ghi nguon neu bat buoc.",
+  "Cam CC BY-NC, BBC RemArc, meme/nhac khong ro nguon cho video kiem tien/quang cao/app.",
+  "Nhac kho nen tang (TikTok CML/Meta/YouTube) chi dung trong dung nen tang do; video dang cheo dung nguon cheo nen tang.",
+  "Khong scraping hang loat Pixabay; tai tung file can dung, luu link + certificate neu co."
+ ],
+ "sources": [
+  {
+   "access": "direct-zip-no-account",
+   "attribution_required": false,
+   "commercial": true,
+   "id": "kenney-cc0",
+   "kind": [
+    "sfx",
+    "jingle"
+   ],
+   "license": "CC0",
+   "note": "Nhom duy nhat trong danh sach nay duoc dong goi kem skill/host lai thoai mai.",
+   "packs": [
+    {
+     "name": "UI Audio",
+     "page": "https://kenney.nl/assets/ui-audio",
+     "mirror": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/cc0/kenney/kenney_ui-audio.zip"
+    },
+    {
+     "name": "Interface Sounds",
+     "page": "https://kenney.nl/assets/interface-sounds",
+     "mirror": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/cc0/kenney/kenney_interface-sounds.zip"
+    },
+    {
+     "name": "Impact Sounds",
+     "page": "https://kenney.nl/assets/impact-sounds",
+     "mirror": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/cc0/kenney/kenney_impact-sounds.zip"
+    },
+    {
+     "name": "RPG Audio",
+     "page": "https://kenney.nl/assets/rpg-audio",
+     "mirror": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/cc0/kenney/kenney_rpg-audio.zip"
+    },
+    {
+     "name": "Music Jingles",
+     "page": "https://kenney.nl/assets/music-jingles",
+     "mirror": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/cc0/kenney/kenney_music-jingles.zip"
+    },
+    {
+     "name": "Sci-fi Sounds",
+     "page": "https://kenney.nl/assets/sci-fi-sounds",
+     "mirror": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/cc0/kenney/kenney_sci-fi-sounds.zip"
+    }
+   ],
+   "redistribute_files": true,
+   "manifest": "https://github.com/babyskill/free-audio-catalog/blob/main/cc0/kenney/MANIFEST.md"
+  },
+  {
+   "access": "public-api",
+   "attribution_required": "cc0 no, by yes",
+   "commercial": "cc0/by only",
+   "endpoint": "https://api.openverse.org/v1/audio/?q={query}&license=cc0&format=json",
+   "id": "openverse-cc0",
+   "kind": [
+    "sfx",
+    "ambience",
+    "foley",
+    "music"
+   ],
+   "license": "per-file, filter cc0 first, by only with attribution",
+   "note": "Anonymous rate limit thap (test 2026-12-18: 429); cache ket qua, doi chieu license o trang goc foreign_landing_url.",
+   "redistribute_files": "cc0 yes, by with attribution"
+  },
+  {
+   "access": "direct-download-no-account",
+   "attribution_required": false,
+   "commercial": true,
+   "id": "opengameart-cc0",
+   "kind": [
+    "sfx",
+    "music"
+   ],
+   "license": "per-asset; filter CC0",
+   "note": "Tranh CC BY-SA/GPL; kiem license tung file, khong tin ten collection.",
+   "redistribute_files": true
+  },
+  {
+   "access": "direct-download-no-account",
+   "attribution_required": false,
+   "commercial": true,
+   "id": "mixkit",
+   "kind": [
+    "sfx",
+    "music"
+   ],
+   "license": "Mixkit Free License",
+   "note": "Nhac cam CD/DVD/game/TV-radio. Moi Muse tu tai tu Mixkit, khong host lai file.",
+   "pages": [
+    "https://mixkit.co/free-sound-effects/",
+    "https://mixkit.co/free-stock-music/"
+   ],
+   "redistribute_files": false
+  },
+  {
+   "access": "download-per-file",
+   "attribution_required": false,
+   "commercial": true,
+   "id": "pixabay",
+   "kind": [
+    "sfx",
+    "music"
+   ],
+   "license": "Pixabay Content License",
+   "note": "Tranh track Content ID icon khien cho YouTube; luu link file + certificate; cam scraping/standalone.",
+   "redistribute_files": false
+  },
+  {
+   "access": "direct-zip-parts",
+   "archive": "https://sonniss.com/gameaudiogdc/",
+   "attribution_required": false,
+   "commercial": true,
+   "id": "sonniss-gdc",
+   "kind": [
+    "sfx",
+    "ambience",
+    "foley",
+    "cinematic"
+   ],
+   "license": "Sonniss GameAudioGDC royalty-free",
+   "note": "Bundle 2026 7.47GB+; moi Muse tu tai tu Sonniss khi can, khong dong goi/host lai, cam train AI.",
+   "page": "https://gdc.sonniss.com/",
+   "redistribute_files": false
+  },
+  {
+   "access": "download-pack-per-topic",
+   "attribution_required": false,
+   "commercial": true,
+   "id": "99sounds",
+   "kind": [
+    "sfx",
+    "ambience",
+    "foley",
+    "loops"
+   ],
+   "license": "99Sounds royalty-free",
+   "license_page": "https://99sounds.org/license/",
+   "note": "Cam app noise/sleep-sound; moi Muse tu tai pack tu nguon goc.",
+   "redistribute_files": false
+  },
+  {
+   "access": "github-raw + mcp",
+   "attribution_required": false,
+   "commercial": "use in own videos per terms, rights not guaranteed",
+   "id": "editatlas",
+   "kind": [
+    "sfx"
+   ],
+   "license": "no licence grant / no rights warranty per EditAtlas Terms 2026-12-02",
+   "note": "Tien de dat SFX len video; khong lam nguon duy nhat cho quang cao/client/app ban.",
+   "redistribute_files": false
+  },
+  {
+   "access": "account-download-mp3-limited",
+   "attribution_required": true,
+   "commercial": true,
+   "id": "zapsplat-basic",
+   "kind": [
+    "sfx",
+    "music"
+   ],
+   "license": "ZapSplat Standard License, Basic free",
+   "note": "Bat buoc ghi ZapSplat; chi dung khi thieu nguon khong ghi nguon.",
+   "redistribute_files": false
+  },
+  {
+   "access": "in-platform",
+   "commercial": "within platform only",
+   "id": "platform-libraries",
+   "kind": [
+    "music",
+    "sfx"
+   ],
+   "license": "platform-scoped only",
+   "note": "TikTok Commercial Music Library = TikTok only; Meta Sound Collection = Facebook/Instagram only; YouTube Audio Library = coi nhu YouTube only.",
+   "redistribute_files": false
+  }
+ ],
+ "updated": "2026-12-18",
+ "version": "0.2.0",
+ "repository": "https://github.com/babyskill/free-audio-catalog"
+}
