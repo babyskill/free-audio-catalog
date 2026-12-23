@@ -1,0 +1,3468 @@
+{
+ "pack": "ace-step-generated-v1",
+ "generated_at": "2026-12-23",
+ "count": 144,
+ "source": "Generated locally with Mirli 0.11.0 / audio.cpp v0.9.9, ACE-Step 1.5 Turbo (GGUF), Apple M4 Metal, 2026-12-22 night batch.",
+ "license": "ACE-Step model weights are MIT. Commercial use of generated output relies on the model publisher statement (training data described as licensed/royalty-free/public-domain/synthetic); MIT itself has no output clause and no indemnification is provided. Files in this folder may be downloaded, bundled and re-hosted with this notice kept.",
+ "format": "MP3 128kbps preview masters, music normalized -14 LUFS, true peak <= -1 dBTP.",
+ "items": [
+  {
+   "filename": "music_piano_meditation_slow_a.mp3",
+   "group": "music",
+   "prompt": "slow calm meditation piano, sparse soft notes with warm reverb, 50 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "piano thiền chậm",
+    "tĩnh"
+   ],
+   "tags_en": [
+    "meditation piano",
+    "slow",
+    "calm"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1685214478,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.52,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "aef2486dde4aa2da72d7289388909f8a7fa70872efdf6a0410fc918f8edc210c",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_piano_meditation_slow_a.mp3"
+  },
+  {
+   "filename": "music_piano_meditation_slow_b.mp3",
+   "group": "music",
+   "prompt": "slow calm meditation piano, sparse soft notes with warm reverb, 50 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "piano thiền chậm",
+    "tĩnh"
+   ],
+   "tags_en": [
+    "meditation piano",
+    "slow",
+    "calm"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1467958794,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.49,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "9c06aa86a8bb21dbacda25ddae023087d55245ba80d66701ff9b1ada3c1c213a",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_piano_meditation_slow_b.mp3"
+  },
+  {
+   "filename": "music_piano_meditation_dawn_a.mp3",
+   "group": "music",
+   "prompt": "gentle dawn meditation piano with soft pad, hopeful and still, 55 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "piano thiền bình minh",
+    "tĩnh"
+   ],
+   "tags_en": [
+    "meditation piano",
+    "dawn",
+    "pad"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 352996836,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.02,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "c78d04c66867be8d50d65f87fd360150e5c868292f15b17fa87f55e78c2342b3",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_piano_meditation_dawn_a.mp3"
+  },
+  {
+   "filename": "music_piano_meditation_dawn_b.mp3",
+   "group": "music",
+   "prompt": "gentle dawn meditation piano with soft pad, hopeful and still, 55 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "piano thiền bình minh",
+    "tĩnh"
+   ],
+   "tags_en": [
+    "meditation piano",
+    "dawn",
+    "pad"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1236637760,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.85,
+   "true_peak_dbtp": -1.47,
+   "sha256_mp3": "eaeef0a3865ecd3cfecef5ac4b11837c22e6d31d32109b8e2057173eeef060d5",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_piano_meditation_dawn_b.mp3"
+  },
+  {
+   "filename": "music_piano_calm_rain_a.mp3",
+   "group": "music",
+   "prompt": "calm piano melody like soft rain, delicate high notes, 60 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "piano mưa nhẹ",
+    "êm"
+   ],
+   "tags_en": [
+    "calm piano",
+    "rain",
+    "delicate"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 533182669,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.27,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "c5b6e29776232475fb720e006dca2cc04dc5711e68bcc89677c6580bf77d3aa5",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_piano_calm_rain_a.mp3"
+  },
+  {
+   "filename": "music_piano_calm_rain_b.mp3",
+   "group": "music",
+   "prompt": "calm piano melody like soft rain, delicate high notes, 60 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "piano mưa nhẹ",
+    "êm"
+   ],
+   "tags_en": [
+    "calm piano",
+    "rain",
+    "delicate"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 786327702,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.08,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "1a0e9fae9fa71445de5e92ef02cbf6d5de3e05b1f1356f419da3b81b1b630150",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_piano_calm_rain_b.mp3"
+  },
+  {
+   "filename": "music_piano_minimal_focus_a.mp3",
+   "group": "music",
+   "prompt": "minimal piano pattern, clean repeating notes, quiet concentration, 65 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "piano tối giản",
+    "tập trung"
+   ],
+   "tags_en": [
+    "minimal piano",
+    "focus",
+    "clean"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 648900934,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.93,
+   "true_peak_dbtp": -1.47,
+   "sha256_mp3": "fce9a37df971c00aa756c0d803546b23ff773b82e82553109c00604176a7d8c6",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_piano_minimal_focus_a.mp3"
+  },
+  {
+   "filename": "music_piano_minimal_focus_b.mp3",
+   "group": "music",
+   "prompt": "minimal piano pattern, clean repeating notes, quiet concentration, 65 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "piano tối giản",
+    "tập trung"
+   ],
+   "tags_en": [
+    "minimal piano",
+    "focus",
+    "clean"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1204695995,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.14,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "83cd45a5df1aa87399e11ed032e99bcc18c5e7a82bb97dbc08cf8388fee5fc8b",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_piano_minimal_focus_b.mp3"
+  },
+  {
+   "filename": "music_acoustic_family_warm_a.mp3",
+   "group": "music",
+   "prompt": "warm acoustic guitar and piano family background, cozy and tender, 80 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "acoustic gia đình",
+    "ấm"
+   ],
+   "tags_en": [
+    "acoustic family",
+    "warm",
+    "guitar"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1174223062,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.12,
+   "true_peak_dbtp": -1.48,
+   "sha256_mp3": "f94df9184b348cc17122c5de860470a9bf31cf78ee1b346c5682712e29812d4f",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_acoustic_family_warm_a.mp3"
+  },
+  {
+   "filename": "music_acoustic_family_warm_b.mp3",
+   "group": "music",
+   "prompt": "warm acoustic guitar and piano family background, cozy and tender, 80 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "acoustic gia đình",
+    "ấm"
+   ],
+   "tags_en": [
+    "acoustic family",
+    "warm",
+    "guitar"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1760263167,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.88,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "f4e688ac162302010140866fd4c14bbe6233fd5d8ddedc157f34e08f7687a757",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_acoustic_family_warm_b.mp3"
+  },
+  {
+   "filename": "music_acoustic_home_cooking_a.mp3",
+   "group": "music",
+   "prompt": "light acoustic guitar with soft shaker, homey cooking lifestyle mood, 90 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "acoustic nấu ăn",
+    "nhà"
+   ],
+   "tags_en": [
+    "acoustic",
+    "home cooking",
+    "light"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 183237752,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.5,
+   "true_peak_dbtp": -1.48,
+   "sha256_mp3": "880b35da88a2b4117fa3ed97e14e443f3c0e0f47c838fbbdeb6f646e0a8554c2",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_acoustic_home_cooking_a.mp3"
+  },
+  {
+   "filename": "music_acoustic_home_cooking_b.mp3",
+   "group": "music",
+   "prompt": "light acoustic guitar with soft shaker, homey cooking lifestyle mood, 90 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "acoustic nấu ăn",
+    "nhà"
+   ],
+   "tags_en": [
+    "acoustic",
+    "home cooking",
+    "light"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 2141752805,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.88,
+   "true_peak_dbtp": -1.48,
+   "sha256_mp3": "7a7d468ab3da8e0b1b423e2416823f59e7ad64183916f5d9787888c77b51de9a",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_acoustic_home_cooking_b.mp3"
+  },
+  {
+   "filename": "music_acoustic_sunday_morning_a.mp3",
+   "group": "music",
+   "prompt": "relaxed Sunday morning acoustic, fingerpicked guitar and soft bass, 75 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "acoustic sáng chủ nhật",
+    "thư giãn"
+   ],
+   "tags_en": [
+    "acoustic",
+    "sunday morning",
+    "relaxed"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1254303305,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.16,
+   "true_peak_dbtp": -1.39,
+   "sha256_mp3": "36fb8f4ff17cdcb003ffe799466f69176dfe214c689d78ca743b7993f2fb8783",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_acoustic_sunday_morning_a.mp3"
+  },
+  {
+   "filename": "music_acoustic_sunday_morning_b.mp3",
+   "group": "music",
+   "prompt": "relaxed Sunday morning acoustic, fingerpicked guitar and soft bass, 75 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "acoustic sáng chủ nhật",
+    "thư giãn"
+   ],
+   "tags_en": [
+    "acoustic",
+    "sunday morning",
+    "relaxed"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1043093932,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.41,
+   "true_peak_dbtp": -1.48,
+   "sha256_mp3": "ee922378af3bdde45262f5358c55a34278dddc9829877856d42c1bb8dbd82472",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_acoustic_sunday_morning_b.mp3"
+  },
+  {
+   "filename": "music_corporate_tech_upbeat_a.mp3",
+   "group": "music",
+   "prompt": "upbeat corporate tech background, bright synth plucks and steady beat, 120 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "corporate công nghệ",
+    "quảng cáo"
+   ],
+   "tags_en": [
+    "corporate tech",
+    "upbeat",
+    "advertising"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1038900902,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -2.37,
+   "sha256_mp3": "727982ca7da34b83c7b9abfffca4320827858caa3a58a9ff019d9a28d5829b6e",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_corporate_tech_upbeat_a.mp3"
+  },
+  {
+   "filename": "music_corporate_tech_upbeat_b.mp3",
+   "group": "music",
+   "prompt": "upbeat corporate tech background, bright synth plucks and steady beat, 120 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "corporate công nghệ",
+    "quảng cáo"
+   ],
+   "tags_en": [
+    "corporate tech",
+    "upbeat",
+    "advertising"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 188616180,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.01,
+   "true_peak_dbtp": -1.47,
+   "sha256_mp3": "a111b088753ac0fa8f22034543f0ebd4a17a88dc590747d041a77333154515db",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_corporate_tech_upbeat_b.mp3"
+  },
+  {
+   "filename": "music_corporate_inspiring_piano_a.mp3",
+   "group": "music",
+   "prompt": "inspiring corporate piano with strings build, confident business mood, 110 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "corporate truyền cảm hứng",
+    "doanh nghiệp"
+   ],
+   "tags_en": [
+    "corporate",
+    "inspiring",
+    "piano strings"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 268635904,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -3.4,
+   "sha256_mp3": "8c7771730d4b6e9d429ef657683fa14de5d275c0e704028357417cff372a1565",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_corporate_inspiring_piano_a.mp3"
+  },
+  {
+   "filename": "music_corporate_inspiring_piano_b.mp3",
+   "group": "music",
+   "prompt": "inspiring corporate piano with strings build, confident business mood, 110 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "corporate truyền cảm hứng",
+    "doanh nghiệp"
+   ],
+   "tags_en": [
+    "corporate",
+    "inspiring",
+    "piano strings"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1350628033,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "de4f4de24c682bb1dd7df83dc0b273a4504d605f718e9c170a758ce4af5bf51b",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_corporate_inspiring_piano_b.mp3"
+  },
+  {
+   "filename": "music_tech_product_launch_a.mp3",
+   "group": "music",
+   "prompt": "modern tech product launch groove, pulsing synth bass and crisp drums, 124 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ra mắt sản phẩm",
+    "công nghệ"
+   ],
+   "tags_en": [
+    "tech launch",
+    "groove",
+    "modern"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 797234619,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -1.74,
+   "sha256_mp3": "cd74dce192dd61c58f739debc872f315f5a02b0b2857e3bb346c996e6193e388",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_tech_product_launch_a.mp3"
+  },
+  {
+   "filename": "music_tech_product_launch_b.mp3",
+   "group": "music",
+   "prompt": "modern tech product launch groove, pulsing synth bass and crisp drums, 124 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ra mắt sản phẩm",
+    "công nghệ"
+   ],
+   "tags_en": [
+    "tech launch",
+    "groove",
+    "modern"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1485434049,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.99,
+   "true_peak_dbtp": -2.07,
+   "sha256_mp3": "9aacd3b12b8b39dfa0e7500c35c8b9c81ffad939239c48c4c00d07a4bbe5ed24",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_tech_product_launch_b.mp3"
+  },
+  {
+   "filename": "music_startup_bright_motivation_a.mp3",
+   "group": "music",
+   "prompt": "bright startup motivation track, ukulele-like plucks and handclaps, 115 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "khởi nghiệp",
+    "động lực"
+   ],
+   "tags_en": [
+    "startup",
+    "motivation",
+    "bright"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 102901264,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.01,
+   "true_peak_dbtp": -1.43,
+   "sha256_mp3": "a5664b1bfa16d54e1ce5ae0be329402ec11faea53371a2d60b192c17f0b2924a",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_startup_bright_motivation_a.mp3"
+  },
+  {
+   "filename": "music_startup_bright_motivation_b.mp3",
+   "group": "music",
+   "prompt": "bright startup motivation track, ukulele-like plucks and handclaps, 115 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "khởi nghiệp",
+    "động lực"
+   ],
+   "tags_en": [
+    "startup",
+    "motivation",
+    "bright"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 88535059,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.54,
+   "true_peak_dbtp": -1.45,
+   "sha256_mp3": "90f2fc480cd70d1bca9d93b9fc32a9c4e11c82ddf736d5c7dc6a778300ceef2a",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_startup_bright_motivation_b.mp3"
+  },
+  {
+   "filename": "music_health_suspense_soft_a.mp3",
+   "group": "music",
+   "prompt": "soft health suspense underscore, gentle pulse and sparse piano, caring not scary, 70 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "hồi hộp sức khoẻ nhẹ",
+    "quan tâm"
+   ],
+   "tags_en": [
+    "health suspense",
+    "soft pulse",
+    "caring"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1505303129,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.07,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "09a8f3e2270bd397310aa3ec0783b62246f6ce5217963668e632921a64d28f7e",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_health_suspense_soft_a.mp3"
+  },
+  {
+   "filename": "music_health_suspense_soft_b.mp3",
+   "group": "music",
+   "prompt": "soft health suspense underscore, gentle pulse and sparse piano, caring not scary, 70 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "hồi hộp sức khoẻ nhẹ",
+    "quan tâm"
+   ],
+   "tags_en": [
+    "health suspense",
+    "soft pulse",
+    "caring"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1712485863,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.99,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "e5ea81d10f3dccbdf39ffe9759bdd20c5c93dadcb43a85a61819728157f7ab23",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_health_suspense_soft_b.mp3"
+  },
+  {
+   "filename": "music_health_documentary_calm_a.mp3",
+   "group": "music",
+   "prompt": "calm health documentary background, warm piano and soft strings, trustworthy, 72 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "tài liệu sức khoẻ",
+    "tin cậy"
+   ],
+   "tags_en": [
+    "health documentary",
+    "calm",
+    "trust"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1272480903,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.18,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "e5ad2f54fa1c0e72e9b9c31992bc7127d8d62b32ec6c5786e7385ebdfa431991",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_health_documentary_calm_a.mp3"
+  },
+  {
+   "filename": "music_health_documentary_calm_b.mp3",
+   "group": "music",
+   "prompt": "calm health documentary background, warm piano and soft strings, trustworthy, 72 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "tài liệu sức khoẻ",
+    "tin cậy"
+   ],
+   "tags_en": [
+    "health documentary",
+    "calm",
+    "trust"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 326479728,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.02,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "cde95d48dfd8351f3d9f1e318d1fb081e11c25d62f790e26663fdd4184572dd4",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_health_documentary_calm_b.mp3"
+  },
+  {
+   "filename": "music_medical_explainer_light_a.mp3",
+   "group": "music",
+   "prompt": "light medical explainer background, clean marimba and soft beat, friendly science, 95 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "giải thích y tế",
+    "thân thiện"
+   ],
+   "tags_en": [
+    "medical explainer",
+    "light",
+    "friendly"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 913576644,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.87,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "e673be8f4d06113aa8c4f25fa4d5c878ad91e34cf388cc4bdcca042c4db31f16",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_medical_explainer_light_a.mp3"
+  },
+  {
+   "filename": "music_medical_explainer_light_b.mp3",
+   "group": "music",
+   "prompt": "light medical explainer background, clean marimba and soft beat, friendly science, 95 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "giải thích y tế",
+    "thân thiện"
+   ],
+   "tags_en": [
+    "medical explainer",
+    "light",
+    "friendly"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1900884502,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.99,
+   "true_peak_dbtp": -2.67,
+   "sha256_mp3": "72fa5e96db8ce2874efaa6f6d8dc95ae3673e3fc42e913641effe3d163f772bf",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_medical_explainer_light_b.mp3"
+  },
+  {
+   "filename": "music_game_playful_bounce_a.mp3",
+   "group": "music",
+   "prompt": "playful casual game loop, bouncy marimba and pizzicato strings, 130 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "game vui nhộn",
+    "nảy"
+   ],
+   "tags_en": [
+    "playful game",
+    "bouncy",
+    "marimba"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1326532953,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.05,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "ced998d858f235e6bff0ece5d2354e8101855036a57cfb0ca776391f29e0807e",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_game_playful_bounce_a.mp3"
+  },
+  {
+   "filename": "music_game_playful_bounce_b.mp3",
+   "group": "music",
+   "prompt": "playful casual game loop, bouncy marimba and pizzicato strings, 130 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "game vui nhộn",
+    "nảy"
+   ],
+   "tags_en": [
+    "playful game",
+    "bouncy",
+    "marimba"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1087517608,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.57,
+   "true_peak_dbtp": -1.47,
+   "sha256_mp3": "b9ccb83ca35adf29a658ab8d7e56aadf8b5dc2ff0590a60b0cd38421df59ece6",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_game_playful_bounce_b.mp3"
+  },
+  {
+   "filename": "music_game_puzzle_cute_a.mp3",
+   "group": "music",
+   "prompt": "cute puzzle game background, glockenspiel and soft ukulele, 120 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "game xếp hình",
+    "dễ thương"
+   ],
+   "tags_en": [
+    "puzzle game",
+    "cute",
+    "glockenspiel"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1479735767,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.99,
+   "true_peak_dbtp": -2.75,
+   "sha256_mp3": "0e2f32597aaacbc0524b8e30e139b56a4286b6d2c36b1fb4ecdaafd79aed5f09",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_game_puzzle_cute_a.mp3"
+  },
+  {
+   "filename": "music_game_puzzle_cute_b.mp3",
+   "group": "music",
+   "prompt": "cute puzzle game background, glockenspiel and soft ukulele, 120 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "game xếp hình",
+    "dễ thương"
+   ],
+   "tags_en": [
+    "puzzle game",
+    "cute",
+    "glockenspiel"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 753458267,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.09,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "9f50f412af82eddab1c00df6b3c65f764bf7d05f07929a89b18f866c18ff8182",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_game_puzzle_cute_b.mp3"
+  },
+  {
+   "filename": "music_game_adventure_light_a.mp3",
+   "group": "music",
+   "prompt": "light adventure game theme, flute melody and marching snare, cheerful quest, 125 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "game phiêu lưu",
+    "vui"
+   ],
+   "tags_en": [
+    "adventure game",
+    "light",
+    "quest"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 183880910,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.04,
+   "true_peak_dbtp": -1.43,
+   "sha256_mp3": "a5a252c17631982a21dd07c7ae76eb2fc9700b96bbd697287e73a11eacbe385e",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_game_adventure_light_a.mp3"
+  },
+  {
+   "filename": "music_game_adventure_light_b.mp3",
+   "group": "music",
+   "prompt": "light adventure game theme, flute melody and marching snare, cheerful quest, 125 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "game phiêu lưu",
+    "vui"
+   ],
+   "tags_en": [
+    "adventure game",
+    "light",
+    "quest"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1517076992,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.11,
+   "true_peak_dbtp": -1.46,
+   "sha256_mp3": "5f0cf1d3a4985498510c37b7e40a5c3decab84d7f1d3cfac2c9f912e3390c098",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_game_adventure_light_b.mp3"
+  },
+  {
+   "filename": "music_lofi_study_beat_a.mp3",
+   "group": "music",
+   "prompt": "lo-fi study beat, dusty piano chords and vinyl crackle, relaxed groove, 75 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "lo-fi học tập",
+    "thư giãn"
+   ],
+   "tags_en": [
+    "lofi study",
+    "beat",
+    "vinyl"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1293685822,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.27,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "a2482f2ad6be0e13afe71a37fe735f76b80832e6d5961c2e9b8a7148f011fa23",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_lofi_study_beat_a.mp3"
+  },
+  {
+   "filename": "music_lofi_study_beat_b.mp3",
+   "group": "music",
+   "prompt": "lo-fi study beat, dusty piano chords and vinyl crackle, relaxed groove, 75 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "lo-fi học tập",
+    "thư giãn"
+   ],
+   "tags_en": [
+    "lofi study",
+    "beat",
+    "vinyl"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1226663090,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.88,
+   "true_peak_dbtp": -1.42,
+   "sha256_mp3": "0c3494850cfa076c165cfcc6711a3ce22f724806f7ba49f14badbde196267cd6",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_lofi_study_beat_b.mp3"
+  },
+  {
+   "filename": "music_lofi_cafe_evening_a.mp3",
+   "group": "music",
+   "prompt": "lo-fi cafe evening groove, mellow Rhodes chords and soft drums, 80 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "lo-fi quán cà phê",
+    "tối"
+   ],
+   "tags_en": [
+    "lofi cafe",
+    "evening",
+    "mellow"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 2086975046,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.02,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "308ed83dc1339d1a3fa69177494a939cad8cf1693c1d62e27652664190541319",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_lofi_cafe_evening_a.mp3"
+  },
+  {
+   "filename": "music_lofi_cafe_evening_b.mp3",
+   "group": "music",
+   "prompt": "lo-fi cafe evening groove, mellow Rhodes chords and soft drums, 80 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "lo-fi quán cà phê",
+    "tối"
+   ],
+   "tags_en": [
+    "lofi cafe",
+    "evening",
+    "mellow"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 920324861,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.06,
+   "true_peak_dbtp": -1.42,
+   "sha256_mp3": "c27dbc4aca520829516ebf311bf9f3e0801ab990c9961191c6a83417120f54c2",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_lofi_cafe_evening_b.mp3"
+  },
+  {
+   "filename": "music_lofi_rainy_window_a.mp3",
+   "group": "music",
+   "prompt": "rainy window lo-fi, soft guitar loops and gentle rain texture, 70 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "lo-fi mưa cửa sổ",
+    "êm"
+   ],
+   "tags_en": [
+    "lofi rain",
+    "window",
+    "soft"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 2029597676,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -2.07,
+   "sha256_mp3": "9125399b687b24d9be229368edea37c9b57189db1d4abbdfc73145f023c5f474",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_lofi_rainy_window_a.mp3"
+  },
+  {
+   "filename": "music_lofi_rainy_window_b.mp3",
+   "group": "music",
+   "prompt": "rainy window lo-fi, soft guitar loops and gentle rain texture, 70 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "lo-fi mưa cửa sổ",
+    "êm"
+   ],
+   "tags_en": [
+    "lofi rain",
+    "window",
+    "soft"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 260150181,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.03,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "a0f85ed81cbaf6a4dd2039a5ec62603bc3f89529786905f718c36dd8336cbc79",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_lofi_rainy_window_b.mp3"
+  },
+  {
+   "filename": "music_cinematic_emotional_strings_a.mp3",
+   "group": "music",
+   "prompt": "emotional cinematic strings and piano, heartfelt swelling theme, 65 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "điện ảnh cảm xúc",
+    "dây"
+   ],
+   "tags_en": [
+    "cinematic",
+    "emotional",
+    "strings"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1403976078,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.93,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "a70425e90051960c6de1841733e14c57f902358d172ee1f33031d489015e3c0d",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_cinematic_emotional_strings_a.mp3"
+  },
+  {
+   "filename": "music_cinematic_emotional_strings_b.mp3",
+   "group": "music",
+   "prompt": "emotional cinematic strings and piano, heartfelt swelling theme, 65 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "điện ảnh cảm xúc",
+    "dây"
+   ],
+   "tags_en": [
+    "cinematic",
+    "emotional",
+    "strings"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 698926902,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "faac79d28ff779cb20b56efd3f8983d80a398b25bdafef57bb562f31e14ec888",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_cinematic_emotional_strings_b.mp3"
+  },
+  {
+   "filename": "music_cinematic_hopeful_rise_a.mp3",
+   "group": "music",
+   "prompt": "hopeful cinematic rise, piano arpeggio and warm strings growing, 80 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "điện ảnh hy vọng",
+    "dâng trào"
+   ],
+   "tags_en": [
+    "cinematic",
+    "hopeful",
+    "rise"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1126956065,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.73,
+   "true_peak_dbtp": -1.41,
+   "sha256_mp3": "746c7d87e0fffd38a4734841d1660350fadf64613bf4ba596f26cc1016bca3f4",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_cinematic_hopeful_rise_a.mp3"
+  },
+  {
+   "filename": "music_cinematic_hopeful_rise_b.mp3",
+   "group": "music",
+   "prompt": "hopeful cinematic rise, piano arpeggio and warm strings growing, 80 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "điện ảnh hy vọng",
+    "dâng trào"
+   ],
+   "tags_en": [
+    "cinematic",
+    "hopeful",
+    "rise"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1721738909,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.11,
+   "true_peak_dbtp": -1.47,
+   "sha256_mp3": "7d17819787d927f48972c16c4f38fbe45190a22c87238e0a558142325220fe85",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_cinematic_hopeful_rise_b.mp3"
+  },
+  {
+   "filename": "music_cinematic_family_memoir_a.mp3",
+   "group": "music",
+   "prompt": "nostalgic family memoir piano and cello, tender memories mood, 60 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "hồi ký gia đình",
+    "hoài niệm"
+   ],
+   "tags_en": [
+    "family memoir",
+    "nostalgic",
+    "cello"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 236966347,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.8,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "cad3df3da7977792f28be9c2829b33cd694e9bf93785717a42f94d28d3fad6b5",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_cinematic_family_memoir_a.mp3"
+  },
+  {
+   "filename": "music_cinematic_family_memoir_b.mp3",
+   "group": "music",
+   "prompt": "nostalgic family memoir piano and cello, tender memories mood, 60 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "hồi ký gia đình",
+    "hoài niệm"
+   ],
+   "tags_en": [
+    "family memoir",
+    "nostalgic",
+    "cello"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 2003981019,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.8,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "26fcd39e2fb717986ba3531826ac7a3462f772ebd084f6c5c9104eafff03ffb6",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_cinematic_family_memoir_b.mp3"
+  },
+  {
+   "filename": "music_ukulele_happy_sunny_a.mp3",
+   "group": "music",
+   "prompt": "happy sunny ukulele strumming with whistling-like synth lead, 110 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ukulele vui",
+    "nắng"
+   ],
+   "tags_en": [
+    "ukulele",
+    "happy",
+    "sunny"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 57683742,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.72,
+   "true_peak_dbtp": -1.44,
+   "sha256_mp3": "4fbafe8088170bd5b7a3b960d6ff389aab205fdbc154c8b9924a21965fc4e82e",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_ukulele_happy_sunny_a.mp3"
+  },
+  {
+   "filename": "music_ukulele_happy_sunny_b.mp3",
+   "group": "music",
+   "prompt": "happy sunny ukulele strumming with whistling-like synth lead, 110 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ukulele vui",
+    "nắng"
+   ],
+   "tags_en": [
+    "ukulele",
+    "happy",
+    "sunny"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 549545455,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.16,
+   "true_peak_dbtp": -1.42,
+   "sha256_mp3": "b8cefe58f0a838a963700ade0645278ac50c5ffe0e724af346c59c82e0bd8531",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_ukulele_happy_sunny_b.mp3"
+  },
+  {
+   "filename": "music_ukulele_beach_trip_a.mp3",
+   "group": "music",
+   "prompt": "beach trip ukulele and light percussion, carefree holiday mood, 105 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ukulele biển",
+    "du lịch"
+   ],
+   "tags_en": [
+    "ukulele",
+    "beach",
+    "holiday"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 717660673,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.91,
+   "true_peak_dbtp": -1.44,
+   "sha256_mp3": "f5d1bb9b7f6780bac3578b929a309255df3545df4b08c298e194805610a546a5",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_ukulele_beach_trip_a.mp3"
+  },
+  {
+   "filename": "music_ukulele_beach_trip_b.mp3",
+   "group": "music",
+   "prompt": "beach trip ukulele and light percussion, carefree holiday mood, 105 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ukulele biển",
+    "du lịch"
+   ],
+   "tags_en": [
+    "ukulele",
+    "beach",
+    "holiday"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1690912809,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.24,
+   "true_peak_dbtp": -1.45,
+   "sha256_mp3": "db9d5b3c26fe0538428aa370447e04a6b4b3806eb4d0766af4495d1c2b68caf8",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_ukulele_beach_trip_b.mp3"
+  },
+  {
+   "filename": "music_jazz_cafe_soft_a.mp3",
+   "group": "music",
+   "prompt": "soft jazz cafe trio, brushed drums and warm piano chords, 85 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "jazz quán cà phê",
+    "nhẹ"
+   ],
+   "tags_en": [
+    "jazz cafe",
+    "soft trio",
+    "brushed"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 462204917,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.25,
+   "true_peak_dbtp": -1.43,
+   "sha256_mp3": "05dab93afa1ff78a9c740ac0b698475519d56a9bba125d85ef106a575546d910",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_jazz_cafe_soft_a.mp3"
+  },
+  {
+   "filename": "music_jazz_cafe_soft_b.mp3",
+   "group": "music",
+   "prompt": "soft jazz cafe trio, brushed drums and warm piano chords, 85 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "jazz quán cà phê",
+    "nhẹ"
+   ],
+   "tags_en": [
+    "jazz cafe",
+    "soft trio",
+    "brushed"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 326626846,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.63,
+   "true_peak_dbtp": -1.35,
+   "sha256_mp3": "514704a7f54041faf050c20d5ee24b3563b95f7785e4dcdf8bc2e2da2e7448d5",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_jazz_cafe_soft_b.mp3"
+  },
+  {
+   "filename": "music_jazz_lounge_evening_a.mp3",
+   "group": "music",
+   "prompt": "smooth evening lounge jazz, mellow saxophone-like synth and walking bass, 90 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "jazz lounge tối",
+    "êm"
+   ],
+   "tags_en": [
+    "jazz lounge",
+    "evening",
+    "smooth"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1284428348,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.25,
+   "true_peak_dbtp": -1.48,
+   "sha256_mp3": "f275427cf3c0ae22d277e6dc29af40d818b0c9e13f5e21c26c3c4e0a9b023901",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_jazz_lounge_evening_a.mp3"
+  },
+  {
+   "filename": "music_jazz_lounge_evening_b.mp3",
+   "group": "music",
+   "prompt": "smooth evening lounge jazz, mellow saxophone-like synth and walking bass, 90 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "jazz lounge tối",
+    "êm"
+   ],
+   "tags_en": [
+    "jazz lounge",
+    "evening",
+    "smooth"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1549296705,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.71,
+   "true_peak_dbtp": -1.37,
+   "sha256_mp3": "4f7f8393f7164aa8f3c7bb06278b996f871dd4b243a24d92914df881c5753939",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_jazz_lounge_evening_b.mp3"
+  },
+  {
+   "filename": "music_ambient_pad_dream_a.mp3",
+   "group": "music",
+   "prompt": "dreamy ambient pad wash, slow evolving synth clouds, weightless calm, 50 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ambient pad mơ",
+    "nhẹ"
+   ],
+   "tags_en": [
+    "ambient pad",
+    "dream",
+    "calm"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1774015215,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.99,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "16ae511141ad5e815617432f030348a3603c1f42bca80f3216c1065d42f7a996",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_ambient_pad_dream_a.mp3"
+  },
+  {
+   "filename": "music_ambient_pad_dream_b.mp3",
+   "group": "music",
+   "prompt": "dreamy ambient pad wash, slow evolving synth clouds, weightless calm, 50 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ambient pad mơ",
+    "nhẹ"
+   ],
+   "tags_en": [
+    "ambient pad",
+    "dream",
+    "calm"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 333016822,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.94,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "e55dbd2d64bcdd55e5c122f3eefda1dad7c8dc0e32efcb44ed05eb051ad9000c",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_ambient_pad_dream_b.mp3"
+  },
+  {
+   "filename": "music_ambient_space_calm_a.mp3",
+   "group": "music",
+   "prompt": "calm space ambient, deep soft drones and sparse bell tones, 45 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ambient không gian",
+    "tĩnh"
+   ],
+   "tags_en": [
+    "space ambient",
+    "drone",
+    "calm"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 216029899,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -15.01,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "af63fd73904f809fbc3164c0962c1cefd666fcf7982fb0633bc4a662c1a4211c",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_ambient_space_calm_a.mp3"
+  },
+  {
+   "filename": "music_ambient_space_calm_b.mp3",
+   "group": "music",
+   "prompt": "calm space ambient, deep soft drones and sparse bell tones, 45 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ambient không gian",
+    "tĩnh"
+   ],
+   "tags_en": [
+    "space ambient",
+    "drone",
+    "calm"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 994022743,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.26,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "c04973dcb373a63c683f64b05c21e96e83e48a8941991885d7665ab457976f7e",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_ambient_space_calm_b.mp3"
+  },
+  {
+   "filename": "music_folk_vietnam_bamboo_a.mp3",
+   "group": "music",
+   "prompt": "gentle Vietnamese folk inspired background, bamboo flute-like melody and plucked strings, original tune, 80 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "folk Việt Nam",
+    "sáo trúc",
+    "nhẹ"
+   ],
+   "tags_en": [
+    "vietnamese folk",
+    "bamboo flute",
+    "gentle"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 916397600,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.62,
+   "true_peak_dbtp": -1.45,
+   "sha256_mp3": "23cafc4107c970bbb0ec9543b6357fb6703b50388674a719ee989e088bf7956e",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_folk_vietnam_bamboo_a.mp3"
+  },
+  {
+   "filename": "music_folk_vietnam_bamboo_b.mp3",
+   "group": "music",
+   "prompt": "gentle Vietnamese folk inspired background, bamboo flute-like melody and plucked strings, original tune, 80 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "folk Việt Nam",
+    "sáo trúc",
+    "nhẹ"
+   ],
+   "tags_en": [
+    "vietnamese folk",
+    "bamboo flute",
+    "gentle"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 261575921,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.4,
+   "true_peak_dbtp": -1.48,
+   "sha256_mp3": "32d372b9ec4f201c6d9e87bcd8416daa03d162692236ed3d6e72299fb9d04f18",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_folk_vietnam_bamboo_b.mp3"
+  },
+  {
+   "filename": "music_folk_vietnam_river_a.mp3",
+   "group": "music",
+   "prompt": "peaceful river folk background, dan tranh-like plucked arpeggios, original melody, 70 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "folk sông nước",
+    "đàn tranh cảm hứng"
+   ],
+   "tags_en": [
+    "river folk",
+    "plucked strings",
+    "peaceful"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1050463311,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.27,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "f33b3538282117749c85f48c3a0531fed951b0aa989ccef22d568ece07650ba6",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_folk_vietnam_river_a.mp3"
+  },
+  {
+   "filename": "music_folk_vietnam_river_b.mp3",
+   "group": "music",
+   "prompt": "peaceful river folk background, dan tranh-like plucked arpeggios, original melody, 70 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "folk sông nước",
+    "đàn tranh cảm hứng"
+   ],
+   "tags_en": [
+    "river folk",
+    "plucked strings",
+    "peaceful"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 2035945505,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -15.07,
+   "true_peak_dbtp": -1.48,
+   "sha256_mp3": "6b138c0381f1b90e1705579ec0e8289857d5901a06bbd35fd90c411c2b8bfcc6",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_folk_vietnam_river_b.mp3"
+  },
+  {
+   "filename": "music_kids_happy_playground_a.mp3",
+   "group": "music",
+   "prompt": "happy kids playground music, xylophone melody and bouncy bass, 125 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "trẻ em vui",
+    "sân chơi"
+   ],
+   "tags_en": [
+    "kids music",
+    "happy",
+    "xylophone"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 407221492,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.13,
+   "true_peak_dbtp": -1.42,
+   "sha256_mp3": "33dc433dfbf7516d262ad3199a00d19e3152177f1db06442eca36cb54b0f0f68",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_kids_happy_playground_a.mp3"
+  },
+  {
+   "filename": "music_kids_happy_playground_b.mp3",
+   "group": "music",
+   "prompt": "happy kids playground music, xylophone melody and bouncy bass, 125 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "trẻ em vui",
+    "sân chơi"
+   ],
+   "tags_en": [
+    "kids music",
+    "happy",
+    "xylophone"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 866504888,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.29,
+   "true_peak_dbtp": -1.43,
+   "sha256_mp3": "11addf02c54bc3352695ac33ce56916deb9f68d338aa91605288890cced25964",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_kids_happy_playground_b.mp3"
+  },
+  {
+   "filename": "music_kids_learning_song_bg_a.mp3",
+   "group": "music",
+   "prompt": "cheerful kids learning background, simple marimba melody and claps, 115 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "trẻ em học",
+    "vui"
+   ],
+   "tags_en": [
+    "kids learning",
+    "cheerful",
+    "marimba"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1054479363,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -2.18,
+   "sha256_mp3": "fcdcb05bd35226220c375a753e5bfb377b5ea547428e533e319436e61c6b0c83",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_kids_learning_song_bg_a.mp3"
+  },
+  {
+   "filename": "music_kids_learning_song_bg_b.mp3",
+   "group": "music",
+   "prompt": "cheerful kids learning background, simple marimba melody and claps, 115 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "trẻ em học",
+    "vui"
+   ],
+   "tags_en": [
+    "kids learning",
+    "cheerful",
+    "marimba"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 539818935,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -2.03,
+   "sha256_mp3": "9c1fdeecf48524fc9ce6ea0853b1a52b97709de772af5305ecaf92b74b1ccf79",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_kids_learning_song_bg_b.mp3"
+  },
+  {
+   "filename": "music_sport_energy_drive_a.mp3",
+   "group": "music",
+   "prompt": "energetic sport drive track, punchy drums and synth brass stabs, 135 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "thể thao năng lượng",
+    "mạnh"
+   ],
+   "tags_en": [
+    "sport energy",
+    "drive",
+    "drums"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 840656324,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.96,
+   "true_peak_dbtp": -1.41,
+   "sha256_mp3": "2ab8221711c33cdab9d94e8efec93d02de6f1796f6610dd5324f7d11dfd903e0",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_sport_energy_drive_a.mp3"
+  },
+  {
+   "filename": "music_sport_energy_drive_b.mp3",
+   "group": "music",
+   "prompt": "energetic sport drive track, punchy drums and synth brass stabs, 135 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "thể thao năng lượng",
+    "mạnh"
+   ],
+   "tags_en": [
+    "sport energy",
+    "drive",
+    "drums"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 153272385,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -1.97,
+   "sha256_mp3": "e394063d6074df5b0c12154383e6955dc893141289dcb4fb853a487f0727a579",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_sport_energy_drive_b.mp3"
+  },
+  {
+   "filename": "music_sport_training_motivation_a.mp3",
+   "group": "music",
+   "prompt": "training motivation groove, steady kick and rising synth, determined mood, 128 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "tập luyện",
+    "động lực"
+   ],
+   "tags_en": [
+    "training",
+    "motivation",
+    "groove"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1704556969,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.72,
+   "true_peak_dbtp": -1.36,
+   "sha256_mp3": "18d813692cbe3eaf5f56ea9d6696a3d482144bd05664dbfe2ce05dbfd20b444c",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_sport_training_motivation_a.mp3"
+  },
+  {
+   "filename": "music_sport_training_motivation_b.mp3",
+   "group": "music",
+   "prompt": "training motivation groove, steady kick and rising synth, determined mood, 128 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "tập luyện",
+    "động lực"
+   ],
+   "tags_en": [
+    "training",
+    "motivation",
+    "groove"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1932720051,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.78,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "f8b32f462c89915c576f920f14f96a8f81899b94133029ab13ed852eaf757c21",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_sport_training_motivation_b.mp3"
+  },
+  {
+   "filename": "music_news_talkshow_bg_a.mp3",
+   "group": "music",
+   "prompt": "neutral news talkshow background bed, soft pulse and piano, unobtrusive, 95 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "tin tức nền",
+    "talkshow"
+   ],
+   "tags_en": [
+    "news background",
+    "talkshow",
+    "neutral"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1265244120,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.63,
+   "true_peak_dbtp": -1.47,
+   "sha256_mp3": "e413832e110954dc197d4fddf1398f90bedf26f606fe12117f7a02fd837b9c99",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_news_talkshow_bg_a.mp3"
+  },
+  {
+   "filename": "music_news_talkshow_bg_b.mp3",
+   "group": "music",
+   "prompt": "neutral news talkshow background bed, soft pulse and piano, unobtrusive, 95 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "tin tức nền",
+    "talkshow"
+   ],
+   "tags_en": [
+    "news background",
+    "talkshow",
+    "neutral"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 624863033,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.81,
+   "true_peak_dbtp": -1.48,
+   "sha256_mp3": "8e7b11a2075e159c1ddd2a894644518a323545fe1e709dc0ed63c654d35ad3c6",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_news_talkshow_bg_b.mp3"
+  },
+  {
+   "filename": "music_podcast_talk_bg_a.mp3",
+   "group": "music",
+   "prompt": "warm podcast conversation background, mellow guitar loop under speech, 85 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "podcast nền",
+    "trò chuyện"
+   ],
+   "tags_en": [
+    "podcast background",
+    "warm",
+    "talk"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1656716971,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.05,
+   "true_peak_dbtp": -1.48,
+   "sha256_mp3": "3e47947740eff55b08e7b710d5107f3bb5577ec537b98066331c9df07e7ac440",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_podcast_talk_bg_a.mp3"
+  },
+  {
+   "filename": "music_podcast_talk_bg_b.mp3",
+   "group": "music",
+   "prompt": "warm podcast conversation background, mellow guitar loop under speech, 85 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "podcast nền",
+    "trò chuyện"
+   ],
+   "tags_en": [
+    "podcast background",
+    "warm",
+    "talk"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 2042961071,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.12,
+   "true_peak_dbtp": -1.46,
+   "sha256_mp3": "b631735531a5e1510d250969dae0e8d120e574bc1ee3585c2170da70a4787361",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_podcast_talk_bg_b.mp3"
+  },
+  {
+   "filename": "music_cooking_lifestyle_fresh_a.mp3",
+   "group": "music",
+   "prompt": "fresh cooking lifestyle music, light guitar and marimba, appetizing mood, 100 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "nấu ăn tươi",
+    "lifestyle"
+   ],
+   "tags_en": [
+    "cooking lifestyle",
+    "fresh",
+    "marimba"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 4197732,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.49,
+   "true_peak_dbtp": -1.42,
+   "sha256_mp3": "c14983269e72160351baf3c60335b398af1f046135d24d940fc84e42623ad7c4",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_cooking_lifestyle_fresh_a.mp3"
+  },
+  {
+   "filename": "music_cooking_lifestyle_fresh_b.mp3",
+   "group": "music",
+   "prompt": "fresh cooking lifestyle music, light guitar and marimba, appetizing mood, 100 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "nấu ăn tươi",
+    "lifestyle"
+   ],
+   "tags_en": [
+    "cooking lifestyle",
+    "fresh",
+    "marimba"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1124229468,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.13,
+   "true_peak_dbtp": -1.46,
+   "sha256_mp3": "608052d871c8c4277bcef0bb29a93c46f8e0617c8fe9f9cbacf93943d54619ca",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_cooking_lifestyle_fresh_b.mp3"
+  },
+  {
+   "filename": "music_lifestyle_home_decor_a.mp3",
+   "group": "music",
+   "prompt": "cozy home decor lifestyle background, soft piano and acoustic guitar, 88 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "trang trí nhà",
+    "ấm cúng"
+   ],
+   "tags_en": [
+    "home decor",
+    "lifestyle",
+    "cozy"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 150579220,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.08,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "061b70634bce2124b5650c4709b5fdcb1266710ebf6a60ef6b71bbaae790cd1f",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_lifestyle_home_decor_a.mp3"
+  },
+  {
+   "filename": "music_lifestyle_home_decor_b.mp3",
+   "group": "music",
+   "prompt": "cozy home decor lifestyle background, soft piano and acoustic guitar, 88 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "trang trí nhà",
+    "ấm cúng"
+   ],
+   "tags_en": [
+    "home decor",
+    "lifestyle",
+    "cozy"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 526754937,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.07,
+   "true_peak_dbtp": -1.41,
+   "sha256_mp3": "580127d188ada34a1a5f1ec46687e8f6f50caeb87442fa5a9a32733d8dfd34f0",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_lifestyle_home_decor_b.mp3"
+  },
+  {
+   "filename": "music_travel_vlog_sunny_a.mp3",
+   "group": "music",
+   "prompt": "sunny travel vlog background, bright guitar and tropical percussion, 112 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "du lịch vlog",
+    "nắng"
+   ],
+   "tags_en": [
+    "travel vlog",
+    "sunny",
+    "tropical"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 465478910,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -3.56,
+   "sha256_mp3": "bfc955a283dbf5bc52d0ee26e1f3e1112785cd6b30cb8ffc31be0e5a437e2768",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_travel_vlog_sunny_a.mp3"
+  },
+  {
+   "filename": "music_travel_vlog_sunny_b.mp3",
+   "group": "music",
+   "prompt": "sunny travel vlog background, bright guitar and tropical percussion, 112 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "du lịch vlog",
+    "nắng"
+   ],
+   "tags_en": [
+    "travel vlog",
+    "sunny",
+    "tropical"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 2039649256,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "f31bf4514536c8a292a585933f96b801467de7e58ebbba3fc34a6b38d1f2a36c",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_travel_vlog_sunny_b.mp3"
+  },
+  {
+   "filename": "music_travel_mountain_road_a.mp3",
+   "group": "music",
+   "prompt": "mountain road travel music, open acoustic guitar and soft drums, freedom mood, 100 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "du lịch núi",
+    "tự do"
+   ],
+   "tags_en": [
+    "mountain travel",
+    "road",
+    "acoustic"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 451244136,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -3.31,
+   "sha256_mp3": "2c868b49a4e36902d20287f1f46285d16dc433e401fdec1fea81819f75d5cf19",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_travel_mountain_road_a.mp3"
+  },
+  {
+   "filename": "music_travel_mountain_road_b.mp3",
+   "group": "music",
+   "prompt": "mountain road travel music, open acoustic guitar and soft drums, freedom mood, 100 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "du lịch núi",
+    "tự do"
+   ],
+   "tags_en": [
+    "mountain travel",
+    "road",
+    "acoustic"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1904927821,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -2.36,
+   "sha256_mp3": "b7f25f4f2bc5c26c6767238a2d6ef76f51134189b1f62143cc84e4b70490f957",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_travel_mountain_road_b.mp3"
+  },
+  {
+   "filename": "music_christmas_warm_bells_a.mp3",
+   "group": "music",
+   "prompt": "warm Christmas background, gentle sleigh bells and piano, original festive tune, 90 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "giáng sinh ấm",
+    "chuông"
+   ],
+   "tags_en": [
+    "christmas",
+    "warm bells",
+    "festive"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 964792718,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.75,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "d051fb9b1c7a81064e3e299380810085f72fae672afd09de0fadb7873aab4ef4",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_christmas_warm_bells_a.mp3"
+  },
+  {
+   "filename": "music_christmas_warm_bells_b.mp3",
+   "group": "music",
+   "prompt": "warm Christmas background, gentle sleigh bells and piano, original festive tune, 90 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "giáng sinh ấm",
+    "chuông"
+   ],
+   "tags_en": [
+    "christmas",
+    "warm bells",
+    "festive"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1158359258,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.08,
+   "true_peak_dbtp": -1.47,
+   "sha256_mp3": "89394b80d3930592dc07f932ab28279933055ad7a884546710f223a13552aa79",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_christmas_warm_bells_b.mp3"
+  },
+  {
+   "filename": "music_christmas_cozy_fireplace_a.mp3",
+   "group": "music",
+   "prompt": "cozy fireplace Christmas jazz piano, soft brushes and warm chords, original tune, 80 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "giáng sinh lò sưởi",
+    "jazz nhẹ"
+   ],
+   "tags_en": [
+    "christmas jazz",
+    "cozy",
+    "fireplace"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 651903132,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.66,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "775d19e846217400d1a2865a323197d3b236601633c59ac96e39638a9710fb64",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_christmas_cozy_fireplace_a.mp3"
+  },
+  {
+   "filename": "music_christmas_cozy_fireplace_b.mp3",
+   "group": "music",
+   "prompt": "cozy fireplace Christmas jazz piano, soft brushes and warm chords, original tune, 80 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "giáng sinh lò sưởi",
+    "jazz nhẹ"
+   ],
+   "tags_en": [
+    "christmas jazz",
+    "cozy",
+    "fireplace"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 392313549,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.47,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "1529b6572c06f1945309b083b3ce94ada9ff869f307ff418101c53769c325197",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_christmas_cozy_fireplace_b.mp3"
+  },
+  {
+   "filename": "music_tet_spring_fresh_a.mp3",
+   "group": "music",
+   "prompt": "fresh Tet spring festival background, bright plucked strings and light drums, original festive tune, 115 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "tết xuân tươi",
+    "lễ hội"
+   ],
+   "tags_en": [
+    "tet spring",
+    "festive",
+    "fresh"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1993875172,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -3.87,
+   "sha256_mp3": "29479e311db826ca8d463ad4f04e5b3d7931b0e1872d4a47b5c4efe55aaebf6e",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_tet_spring_fresh_a.mp3"
+  },
+  {
+   "filename": "music_tet_spring_fresh_b.mp3",
+   "group": "music",
+   "prompt": "fresh Tet spring festival background, bright plucked strings and light drums, original festive tune, 115 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "tết xuân tươi",
+    "lễ hội"
+   ],
+   "tags_en": [
+    "tet spring",
+    "festive",
+    "fresh"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1320171147,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.01,
+   "true_peak_dbtp": -3.02,
+   "sha256_mp3": "fa048383b105a6a41433438003d3aa6f4374ef2dd934d9fb069f3eaae4705f7b",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_tet_spring_fresh_b.mp3"
+  },
+  {
+   "filename": "music_tet_family_reunion_a.mp3",
+   "group": "music",
+   "prompt": "warm Tet family reunion music, gentle folk strings and piano, original melody, 85 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "tết sum vầy",
+    "gia đình"
+   ],
+   "tags_en": [
+    "tet reunion",
+    "family",
+    "warm"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1585069473,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.51,
+   "true_peak_dbtp": -1.48,
+   "sha256_mp3": "fdeb7d602f0391c05872fc7753b7702a68ccdd356100376fb1a895328581b572",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_tet_family_reunion_a.mp3"
+  },
+  {
+   "filename": "music_tet_family_reunion_b.mp3",
+   "group": "music",
+   "prompt": "warm Tet family reunion music, gentle folk strings and piano, original melody, 85 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "tết sum vầy",
+    "gia đình"
+   ],
+   "tags_en": [
+    "tet reunion",
+    "family",
+    "warm"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1192497851,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -13.89,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "10b0abc46d29761db25321a2d2861770d9022f17abc3243feb24747f7172eaf7",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_tet_family_reunion_b.mp3"
+  },
+  {
+   "filename": "music_sleep_deep_ambient_a.mp3",
+   "group": "music",
+   "prompt": "deep sleep ambient, very slow warm pads and soft low tones, 40 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ngủ sâu",
+    "ambient"
+   ],
+   "tags_en": [
+    "deep sleep",
+    "ambient",
+    "slow"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1798262870,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.61,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "1d3365afc73ebd7f84e3bd1695421d2a92f44c43006f707e949d6510a54b7387",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_sleep_deep_ambient_a.mp3"
+  },
+  {
+   "filename": "music_sleep_deep_ambient_b.mp3",
+   "group": "music",
+   "prompt": "deep sleep ambient, very slow warm pads and soft low tones, 40 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ngủ sâu",
+    "ambient"
+   ],
+   "tags_en": [
+    "deep sleep",
+    "ambient",
+    "slow"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1864042854,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -15.34,
+   "true_peak_dbtp": -1.47,
+   "sha256_mp3": "e29df9abc12eac9e6fdb3168eec39a2f53e855aafdfdf44a269eb27a8761a8f6",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_sleep_deep_ambient_b.mp3"
+  },
+  {
+   "filename": "music_sleep_lullaby_piano_a.mp3",
+   "group": "music",
+   "prompt": "gentle lullaby piano, slow rocking melody, safe and sleepy, 55 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ru ngủ piano",
+    "êm"
+   ],
+   "tags_en": [
+    "lullaby piano",
+    "sleepy",
+    "gentle"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1088529526,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.87,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "8f0d40acff0c69c54312b4190bc3d24fcb778995bc897df91e315ef5e885b737",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_sleep_lullaby_piano_a.mp3"
+  },
+  {
+   "filename": "music_sleep_lullaby_piano_b.mp3",
+   "group": "music",
+   "prompt": "gentle lullaby piano, slow rocking melody, safe and sleepy, 55 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "ru ngủ piano",
+    "êm"
+   ],
+   "tags_en": [
+    "lullaby piano",
+    "sleepy",
+    "gentle"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 2090368946,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.11,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "0e1f35e11b129dc753226e14e8d9346b62b7051285826376be840e7ef35a2e40",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_sleep_lullaby_piano_b.mp3"
+  },
+  {
+   "filename": "music_focus_work_flow_a.mp3",
+   "group": "music",
+   "prompt": "focused work flow background, steady soft electronic pulse and piano, 95 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "tập trung làm việc",
+    "flow"
+   ],
+   "tags_en": [
+    "focus work",
+    "flow",
+    "pulse"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 271384519,
+   "variant": "a",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.0,
+   "true_peak_dbtp": -3.63,
+   "sha256_mp3": "48bb624d2288c8d21a744b8cae987708d2902fc4e52206f44a0d06bc4dfe87af",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_focus_work_flow_a.mp3"
+  },
+  {
+   "filename": "music_focus_work_flow_b.mp3",
+   "group": "music",
+   "prompt": "focused work flow background, steady soft electronic pulse and piano, 95 BPM, instrumental, no vocals, seamless loop",
+   "tags_vi": [
+    "tập trung làm việc",
+    "flow"
+   ],
+   "tags_en": [
+    "focus work",
+    "flow",
+    "pulse"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1231355778,
+   "variant": "b",
+   "duration_s": 30.0,
+   "loopable": true,
+   "lufs": -14.15,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "fb900ac30f67ddd7d2f8a8905136911213fb3a28a8e2b3058d288d85dcf7b354",
+   "bytes": 480812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/music_focus_work_flow_b.mp3"
+  },
+  {
+   "filename": "jingle_logo_reveal_bright_a.mp3",
+   "group": "jingle",
+   "prompt": "bright logo reveal sting, rising sparkle into warm brand chord, instrumental, no vocals",
+   "tags_vi": [
+    "logo sáng",
+    "thương hiệu"
+   ],
+   "tags_en": [
+    "logo reveal",
+    "bright",
+    "brand"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1014961747,
+   "variant": "a",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -14.24,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "ab5d23760a206f1d42331df9c822609540361258da83e2c5def9b9d339e24ca2",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_logo_reveal_bright_a.mp3"
+  },
+  {
+   "filename": "jingle_logo_reveal_bright_b.mp3",
+   "group": "jingle",
+   "prompt": "bright logo reveal sting, rising sparkle into warm brand chord, instrumental, no vocals",
+   "tags_vi": [
+    "logo sáng",
+    "thương hiệu"
+   ],
+   "tags_en": [
+    "logo reveal",
+    "bright",
+    "brand"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1903119061,
+   "variant": "b",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -14.0,
+   "true_peak_dbtp": -1.98,
+   "sha256_mp3": "ee9e221ad3dffcb7d909a4e3a75dc501014ff8bf4fa808975e5a2a484792e88a",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_logo_reveal_bright_b.mp3"
+  },
+  {
+   "filename": "jingle_logo_reveal_minimal_a.mp3",
+   "group": "jingle",
+   "prompt": "minimal logo reveal, single piano note and soft shimmer, instrumental, no vocals",
+   "tags_vi": [
+    "logo tối giản",
+    "nhẹ"
+   ],
+   "tags_en": [
+    "logo reveal",
+    "minimal",
+    "piano"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 2124870665,
+   "variant": "a",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.11,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "e303a331bcccf154a404e973d596bcb920525e2c1aec3704d623f5eedcaabbff",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_logo_reveal_minimal_a.mp3"
+  },
+  {
+   "filename": "jingle_logo_reveal_minimal_b.mp3",
+   "group": "jingle",
+   "prompt": "minimal logo reveal, single piano note and soft shimmer, instrumental, no vocals",
+   "tags_vi": [
+    "logo tối giản",
+    "nhẹ"
+   ],
+   "tags_en": [
+    "logo reveal",
+    "minimal",
+    "piano"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 720394841,
+   "variant": "b",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.0,
+   "true_peak_dbtp": -5.76,
+   "sha256_mp3": "d9ab2080044401b91a7ccab7ff8bf715b2d211250e4bcc2a1b88d4834139910c",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_logo_reveal_minimal_b.mp3"
+  },
+  {
+   "filename": "jingle_logo_reveal_tech_a.mp3",
+   "group": "jingle",
+   "prompt": "tech logo reveal sting, digital arpeggio and confident synth chord, instrumental, no vocals",
+   "tags_vi": [
+    "logo công nghệ",
+    "hiện đại"
+   ],
+   "tags_en": [
+    "logo reveal",
+    "tech",
+    "synth"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 541929589,
+   "variant": "a",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -14.5,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "5c25e1e51ec9afbb334f21859c09228164626949867cf0dc11fcbf217f1bcfc7",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_logo_reveal_tech_a.mp3"
+  },
+  {
+   "filename": "jingle_logo_reveal_tech_b.mp3",
+   "group": "jingle",
+   "prompt": "tech logo reveal sting, digital arpeggio and confident synth chord, instrumental, no vocals",
+   "tags_vi": [
+    "logo công nghệ",
+    "hiện đại"
+   ],
+   "tags_en": [
+    "logo reveal",
+    "tech",
+    "synth"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1031619817,
+   "variant": "b",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -14.61,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "9c10009ccda3d15a7224fd2a23abe9f5fa480ab7b71b414c0352e2628ebae750",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_logo_reveal_tech_b.mp3"
+  },
+  {
+   "filename": "jingle_video_opening_energetic_a.mp3",
+   "group": "jingle",
+   "prompt": "energetic video opening sting, punchy drums and bright synth hook, instrumental, no vocals",
+   "tags_vi": [
+    "mở video sôi động",
+    "hook"
+   ],
+   "tags_en": [
+    "video opening",
+    "energetic",
+    "hook"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1355698369,
+   "variant": "a",
+   "duration_s": 5.0,
+   "loopable": false,
+   "lufs": -13.99,
+   "true_peak_dbtp": -3.17,
+   "sha256_mp3": "2fab3fdbb73dff3619ed55bcab621e1ab32a4f6d7f768444326f0869cd9cf45c",
+   "bytes": 81068,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_video_opening_energetic_a.mp3"
+  },
+  {
+   "filename": "jingle_video_opening_energetic_b.mp3",
+   "group": "jingle",
+   "prompt": "energetic video opening sting, punchy drums and bright synth hook, instrumental, no vocals",
+   "tags_vi": [
+    "mở video sôi động",
+    "hook"
+   ],
+   "tags_en": [
+    "video opening",
+    "energetic",
+    "hook"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1857580017,
+   "variant": "b",
+   "duration_s": 5.0,
+   "loopable": false,
+   "lufs": -14.0,
+   "true_peak_dbtp": -4.29,
+   "sha256_mp3": "7505a52bda8803ae77816326b2ca3003f60021fe4bca5ded8355996cc392856d",
+   "bytes": 81068,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_video_opening_energetic_b.mp3"
+  },
+  {
+   "filename": "jingle_video_opening_calm_a.mp3",
+   "group": "jingle",
+   "prompt": "calm video opening sting, gentle piano motif and soft pad, instrumental, no vocals",
+   "tags_vi": [
+    "mở video êm",
+    "piano"
+   ],
+   "tags_en": [
+    "video opening",
+    "calm",
+    "piano"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1935170919,
+   "variant": "a",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -14.49,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "685f2e3a930a7df6fce2832dfd1bfd3b8c6d530572ee841f003314a0dba14ae9",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_video_opening_calm_a.mp3"
+  },
+  {
+   "filename": "jingle_video_opening_calm_b.mp3",
+   "group": "jingle",
+   "prompt": "calm video opening sting, gentle piano motif and soft pad, instrumental, no vocals",
+   "tags_vi": [
+    "mở video êm",
+    "piano"
+   ],
+   "tags_en": [
+    "video opening",
+    "calm",
+    "piano"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 72222925,
+   "variant": "b",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -12.85,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "75826d85df9dd6675e2b3ed4f9188c1812fedfd8643c8c29b19f8081b69adde4",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_video_opening_calm_b.mp3"
+  },
+  {
+   "filename": "jingle_video_closing_warm_a.mp3",
+   "group": "jingle",
+   "prompt": "warm video closing sting, resolving piano and strings farewell, instrumental, no vocals",
+   "tags_vi": [
+    "kết video ấm",
+    "tạm biệt"
+   ],
+   "tags_en": [
+    "video closing",
+    "warm",
+    "farewell"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1368552269,
+   "variant": "a",
+   "duration_s": 5.0,
+   "loopable": false,
+   "lufs": -15.29,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "9b7475e5a69bb97ff13065f6b025c840adaf28b56538cc6bdb438d1e3237bb4d",
+   "bytes": 81068,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_video_closing_warm_a.mp3"
+  },
+  {
+   "filename": "jingle_video_closing_warm_b.mp3",
+   "group": "jingle",
+   "prompt": "warm video closing sting, resolving piano and strings farewell, instrumental, no vocals",
+   "tags_vi": [
+    "kết video ấm",
+    "tạm biệt"
+   ],
+   "tags_en": [
+    "video closing",
+    "warm",
+    "farewell"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1686463576,
+   "variant": "b",
+   "duration_s": 5.0,
+   "loopable": false,
+   "lufs": -13.88,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "29c69dfa3902b39be7216f85efab2fe2b0af2ab0ee394cb585f75e48cf427d82",
+   "bytes": 81068,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_video_closing_warm_b.mp3"
+  },
+  {
+   "filename": "jingle_video_closing_short_a.mp3",
+   "group": "jingle",
+   "prompt": "short video outro sting, two-note brand motif with pop, instrumental, no vocals",
+   "tags_vi": [
+    "kết video ngắn",
+    "outro"
+   ],
+   "tags_en": [
+    "video outro",
+    "short",
+    "motif"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 384230222,
+   "variant": "a",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.41,
+   "true_peak_dbtp": -1.41,
+   "sha256_mp3": "31847c11245b69612c0513cb18b6dca86847c0baca60d7422153c04cde4c4ec7",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_video_closing_short_a.mp3"
+  },
+  {
+   "filename": "jingle_video_closing_short_b.mp3",
+   "group": "jingle",
+   "prompt": "short video outro sting, two-note brand motif with pop, instrumental, no vocals",
+   "tags_vi": [
+    "kết video ngắn",
+    "outro"
+   ],
+   "tags_en": [
+    "video outro",
+    "short",
+    "motif"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 37379598,
+   "variant": "b",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.11,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "2c08a54eeb0fd3f64dfa705d317342de263f46cbb39ecabb868bb4a8636411e5",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_video_closing_short_b.mp3"
+  },
+  {
+   "filename": "jingle_win_celebration_a.mp3",
+   "group": "jingle",
+   "prompt": "joyful win celebration sting, fanfare bells and confetti pop feel, instrumental, no vocals",
+   "tags_vi": [
+    "thắng ăn mừng",
+    "vui"
+   ],
+   "tags_en": [
+    "win",
+    "celebration",
+    "fanfare"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1374841078,
+   "variant": "a",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -15.39,
+   "true_peak_dbtp": -1.2,
+   "sha256_mp3": "a6050a9398ec95c45ba5145fafb83f9bc1631556118d0fd06a03a9b6b97f6030",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_win_celebration_a.mp3"
+  },
+  {
+   "filename": "jingle_win_celebration_b.mp3",
+   "group": "jingle",
+   "prompt": "joyful win celebration sting, fanfare bells and confetti pop feel, instrumental, no vocals",
+   "tags_vi": [
+    "thắng ăn mừng",
+    "vui"
+   ],
+   "tags_en": [
+    "win",
+    "celebration",
+    "fanfare"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 160845207,
+   "variant": "b",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -13.99,
+   "true_peak_dbtp": -1.69,
+   "sha256_mp3": "6ae926fbbaccd9b92b2dae36742f32a7b1a906a0e7a8ecafa723e27857aebd9b",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_win_celebration_b.mp3"
+  },
+  {
+   "filename": "jingle_win_small_reward_a.mp3",
+   "group": "jingle",
+   "prompt": "small win reward sting, cheerful three-note chime, instrumental, no vocals",
+   "tags_vi": [
+    "thắng nhỏ",
+    "thưởng"
+   ],
+   "tags_en": [
+    "small win",
+    "reward",
+    "chime"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1694468123,
+   "variant": "a",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.01,
+   "true_peak_dbtp": -2.89,
+   "sha256_mp3": "2e179086767a6f03d44aa97f27f570b3acba59cfc24fcfbee89c8da268784d62",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_win_small_reward_a.mp3"
+  },
+  {
+   "filename": "jingle_win_small_reward_b.mp3",
+   "group": "jingle",
+   "prompt": "small win reward sting, cheerful three-note chime, instrumental, no vocals",
+   "tags_vi": [
+    "thắng nhỏ",
+    "thưởng"
+   ],
+   "tags_en": [
+    "small win",
+    "reward",
+    "chime"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 353532927,
+   "variant": "b",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.56,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "e4251dbea1d24a0300e641d01732fd28361b3d68388f746be26d9791ea4cdcbc",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_win_small_reward_b.mp3"
+  },
+  {
+   "filename": "jingle_lose_soft_gentle_a.mp3",
+   "group": "jingle",
+   "prompt": "gentle lose sting, soft descending piano, encouraging not sad, instrumental, no vocals",
+   "tags_vi": [
+    "thua nhẹ",
+    "động viên"
+   ],
+   "tags_en": [
+    "lose soft",
+    "gentle",
+    "piano"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 865162326,
+   "variant": "a",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -13.84,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "2e07c79f30f02c0d696bc962d19ce341b119ae597e4de8647983440cd5507310",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_lose_soft_gentle_a.mp3"
+  },
+  {
+   "filename": "jingle_lose_soft_gentle_b.mp3",
+   "group": "jingle",
+   "prompt": "gentle lose sting, soft descending piano, encouraging not sad, instrumental, no vocals",
+   "tags_vi": [
+    "thua nhẹ",
+    "động viên"
+   ],
+   "tags_en": [
+    "lose soft",
+    "gentle",
+    "piano"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 77792194,
+   "variant": "b",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.63,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "571240d7cc60d23231943005c769b8f12255a6bd81d9fe5b50a21f69660091f9",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_lose_soft_gentle_b.mp3"
+  },
+  {
+   "filename": "jingle_level_complete_bells_a.mp3",
+   "group": "jingle",
+   "prompt": "level complete sting, ascending bells and sparkle finish, instrumental, no vocals",
+   "tags_vi": [
+    "hoàn thành cấp",
+    "chuông"
+   ],
+   "tags_en": [
+    "level complete",
+    "bells",
+    "finish"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 283879356,
+   "variant": "a",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -14.0,
+   "true_peak_dbtp": -2.51,
+   "sha256_mp3": "be1ebc76d1f92597f77069d2255128536d5a5cb63aff00e224c2e1b87532e3e7",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_level_complete_bells_a.mp3"
+  },
+  {
+   "filename": "jingle_level_complete_bells_b.mp3",
+   "group": "jingle",
+   "prompt": "level complete sting, ascending bells and sparkle finish, instrumental, no vocals",
+   "tags_vi": [
+    "hoàn thành cấp",
+    "chuông"
+   ],
+   "tags_en": [
+    "level complete",
+    "bells",
+    "finish"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 498886518,
+   "variant": "b",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -15.02,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "756d51027bd354633fd39d2a067d5bbb3d7fd757152f9bb782731741701d252e",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_level_complete_bells_b.mp3"
+  },
+  {
+   "filename": "jingle_level_complete_fanfare_a.mp3",
+   "group": "jingle",
+   "prompt": "level complete fanfare sting, brass and drum flourish, instrumental, no vocals",
+   "tags_vi": [
+    "hoàn thành cấp",
+    "kèn"
+   ],
+   "tags_en": [
+    "level complete",
+    "fanfare",
+    "brass"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 880005911,
+   "variant": "a",
+   "duration_s": 5.0,
+   "loopable": false,
+   "lufs": -14.6,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "7ae65917c7c93ead64704bda764f5fae0fb75c2eb150d17e076db4673d64211e",
+   "bytes": 81068,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_level_complete_fanfare_a.mp3"
+  },
+  {
+   "filename": "jingle_level_complete_fanfare_b.mp3",
+   "group": "jingle",
+   "prompt": "level complete fanfare sting, brass and drum flourish, instrumental, no vocals",
+   "tags_vi": [
+    "hoàn thành cấp",
+    "kèn"
+   ],
+   "tags_en": [
+    "level complete",
+    "fanfare",
+    "brass"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 107682180,
+   "variant": "b",
+   "duration_s": 5.0,
+   "loopable": false,
+   "lufs": -14.52,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "35370f15caf3dc664038f69e4a9387e869bd6c2ebfdec72053a273f4063165db",
+   "bytes": 81068,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_level_complete_fanfare_b.mp3"
+  },
+  {
+   "filename": "jingle_subscribe_channel_a.mp3",
+   "group": "jingle",
+   "prompt": "friendly subscribe sting, pop and rising chime call to action, instrumental, no vocals",
+   "tags_vi": [
+    "đăng ký kênh",
+    "kêu gọi"
+   ],
+   "tags_en": [
+    "subscribe",
+    "call to action",
+    "chime"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 2128067785,
+   "variant": "a",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.21,
+   "true_peak_dbtp": -1.18,
+   "sha256_mp3": "4b8625e2b2fded9891e40037ecd2067b1d9ccbaace324b410a8b416b147f9318",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_subscribe_channel_a.mp3"
+  },
+  {
+   "filename": "jingle_subscribe_channel_b.mp3",
+   "group": "jingle",
+   "prompt": "friendly subscribe sting, pop and rising chime call to action, instrumental, no vocals",
+   "tags_vi": [
+    "đăng ký kênh",
+    "kêu gọi"
+   ],
+   "tags_en": [
+    "subscribe",
+    "call to action",
+    "chime"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1814918467,
+   "variant": "b",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.0,
+   "true_peak_dbtp": -3.58,
+   "sha256_mp3": "5b940c1e634b6aee4d19a6665eb4b42268b7fb1f7d1111cbf86ae4f1fc8ad365",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_subscribe_channel_b.mp3"
+  },
+  {
+   "filename": "jingle_important_notice_a.mp3",
+   "group": "jingle",
+   "prompt": "important notice sting, clear bell motif with soft pulse, attention friendly, instrumental, no vocals",
+   "tags_vi": [
+    "thông báo quan trọng",
+    "chuông"
+   ],
+   "tags_en": [
+    "important notice",
+    "bell",
+    "attention"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1326107420,
+   "variant": "a",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -13.99,
+   "true_peak_dbtp": -1.67,
+   "sha256_mp3": "0bbac91857d9e5ac63603ba02e32a572e5d8e1bdf2c507395698b6e2f5fc1ff1",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_important_notice_a.mp3"
+  },
+  {
+   "filename": "jingle_important_notice_b.mp3",
+   "group": "jingle",
+   "prompt": "important notice sting, clear bell motif with soft pulse, attention friendly, instrumental, no vocals",
+   "tags_vi": [
+    "thông báo quan trọng",
+    "chuông"
+   ],
+   "tags_en": [
+    "important notice",
+    "bell",
+    "attention"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 944719233,
+   "variant": "b",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.15,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "31e193174eca4c5e88a4abd4b30c89579a4245617795f44970d30a9ed49fc63d",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_important_notice_b.mp3"
+  },
+  {
+   "filename": "jingle_section_transition_a.mp3",
+   "group": "jingle",
+   "prompt": "section transition sting, whoosh into short musical motif, instrumental, no vocals",
+   "tags_vi": [
+    "chuyển mục",
+    "chuyển cảnh"
+   ],
+   "tags_en": [
+    "section transition",
+    "motif",
+    "whoosh"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 259284639,
+   "variant": "a",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.25,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "a6808edec29d6a6c29a87046947cca378c0e68d063f8e13c2a0628781ab4a1c7",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_section_transition_a.mp3"
+  },
+  {
+   "filename": "jingle_section_transition_b.mp3",
+   "group": "jingle",
+   "prompt": "section transition sting, whoosh into short musical motif, instrumental, no vocals",
+   "tags_vi": [
+    "chuyển mục",
+    "chuyển cảnh"
+   ],
+   "tags_en": [
+    "section transition",
+    "motif",
+    "whoosh"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1839666480,
+   "variant": "b",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.01,
+   "true_peak_dbtp": -4.54,
+   "sha256_mp3": "e8ed9f1b68bc81f51e8709c5aee80418899f2fbdf28250ce125392f159ae1aa3",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_section_transition_b.mp3"
+  },
+  {
+   "filename": "jingle_section_transition_news_a.mp3",
+   "group": "jingle",
+   "prompt": "news section transition sting, crisp strings and pulse, instrumental, no vocals",
+   "tags_vi": [
+    "chuyển mục tin tức",
+    "dây"
+   ],
+   "tags_en": [
+    "news transition",
+    "strings",
+    "crisp"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1012032641,
+   "variant": "a",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -12.31,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "c9fc0b2e1a5fd38268af65cc6ac1d628d608d1fe96d582cc885ce171e3f583ed",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_section_transition_news_a.mp3"
+  },
+  {
+   "filename": "jingle_section_transition_news_b.mp3",
+   "group": "jingle",
+   "prompt": "news section transition sting, crisp strings and pulse, instrumental, no vocals",
+   "tags_vi": [
+    "chuyển mục tin tức",
+    "dây"
+   ],
+   "tags_en": [
+    "news transition",
+    "strings",
+    "crisp"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1684101981,
+   "variant": "b",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -14.49,
+   "true_peak_dbtp": -1.48,
+   "sha256_mp3": "5dee87333d9e73817a0e58b31c1261cf9d8a0474aad37135e4a029326ce32a9f",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_section_transition_news_b.mp3"
+  },
+  {
+   "filename": "jingle_app_ad_hook_a.mp3",
+   "group": "jingle",
+   "prompt": "catchy app advertisement hook sting, bright plucks and beat drop, instrumental, no vocals",
+   "tags_vi": [
+    "quảng cáo app",
+    "hook"
+   ],
+   "tags_en": [
+    "app ad",
+    "hook",
+    "catchy"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1077518328,
+   "variant": "a",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -14.0,
+   "true_peak_dbtp": -1.86,
+   "sha256_mp3": "0dd834128c3a77233aecc73ddaac3f7de4dd6447dcd129fbf04e8b9a5cb81c26",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_app_ad_hook_a.mp3"
+  },
+  {
+   "filename": "jingle_app_ad_hook_b.mp3",
+   "group": "jingle",
+   "prompt": "catchy app advertisement hook sting, bright plucks and beat drop, instrumental, no vocals",
+   "tags_vi": [
+    "quảng cáo app",
+    "hook"
+   ],
+   "tags_en": [
+    "app ad",
+    "hook",
+    "catchy"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1487349304,
+   "variant": "b",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -13.98,
+   "true_peak_dbtp": -1.34,
+   "sha256_mp3": "82a8ba92998c0154941266d71c0074c5541432d4fe6d4bf2f3cbeb1696a6a55f",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_app_ad_hook_b.mp3"
+  },
+  {
+   "filename": "jingle_app_ad_premium_a.mp3",
+   "group": "jingle",
+   "prompt": "premium app advertisement sting, elegant piano and deep bass note, instrumental, no vocals",
+   "tags_vi": [
+    "quảng cáo app cao cấp",
+    "sang"
+   ],
+   "tags_en": [
+    "app ad",
+    "premium",
+    "elegant"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1320590422,
+   "variant": "a",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -14.0,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "bb62ea337ec73e09808247fdb9d83cb79a36826d95742e3ce8bf405f8753b534",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_app_ad_premium_a.mp3"
+  },
+  {
+   "filename": "jingle_app_ad_premium_b.mp3",
+   "group": "jingle",
+   "prompt": "premium app advertisement sting, elegant piano and deep bass note, instrumental, no vocals",
+   "tags_vi": [
+    "quảng cáo app cao cấp",
+    "sang"
+   ],
+   "tags_en": [
+    "app ad",
+    "premium",
+    "elegant"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 313064913,
+   "variant": "b",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -14.01,
+   "true_peak_dbtp": -2.09,
+   "sha256_mp3": "f81ab0b6ba1ac3eaacce47aac150bc610be3a3cc4e004391a0e2d5e16d7a07a1",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_app_ad_premium_b.mp3"
+  },
+  {
+   "filename": "jingle_podcast_intro_a.mp3",
+   "group": "jingle",
+   "prompt": "podcast intro sting, warm guitar motif and soft vinyl warmth, instrumental, no vocals",
+   "tags_vi": [
+    "podcast mở đầu",
+    "guitar"
+   ],
+   "tags_en": [
+    "podcast intro",
+    "warm",
+    "guitar"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 10969238,
+   "variant": "a",
+   "duration_s": 5.0,
+   "loopable": false,
+   "lufs": -14.46,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "1dad42f44b3e6785197da02a16111dbd9c35c78fe789ac69c3ad4e0fd56fd163",
+   "bytes": 81068,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_podcast_intro_a.mp3"
+  },
+  {
+   "filename": "jingle_podcast_intro_b.mp3",
+   "group": "jingle",
+   "prompt": "podcast intro sting, warm guitar motif and soft vinyl warmth, instrumental, no vocals",
+   "tags_vi": [
+    "podcast mở đầu",
+    "guitar"
+   ],
+   "tags_en": [
+    "podcast intro",
+    "warm",
+    "guitar"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1585465370,
+   "variant": "b",
+   "duration_s": 5.0,
+   "loopable": false,
+   "lufs": -14.0,
+   "true_peak_dbtp": -5.72,
+   "sha256_mp3": "cd2b03301ac2971cc849e0dc6661955de1f0051c06c6d11a3ee27c56655ef0c6",
+   "bytes": 81068,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_podcast_intro_b.mp3"
+  },
+  {
+   "filename": "jingle_podcast_outro_a.mp3",
+   "group": "jingle",
+   "prompt": "podcast outro sting, mellow resolving guitar motif, instrumental, no vocals",
+   "tags_vi": [
+    "podcast kết",
+    "guitar"
+   ],
+   "tags_en": [
+    "podcast outro",
+    "mellow",
+    "guitar"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1614628098,
+   "variant": "a",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -14.79,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "606529cb3ba584bafaff6e6f7532776d61cc91ecc4159fb0b8c9f3c97594b0d3",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_podcast_outro_a.mp3"
+  },
+  {
+   "filename": "jingle_podcast_outro_b.mp3",
+   "group": "jingle",
+   "prompt": "podcast outro sting, mellow resolving guitar motif, instrumental, no vocals",
+   "tags_vi": [
+    "podcast kết",
+    "guitar"
+   ],
+   "tags_en": [
+    "podcast outro",
+    "mellow",
+    "guitar"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1653471252,
+   "variant": "b",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -13.57,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "b7c5f83d47ac17ffe4d3583d32701a5e5e76abf768151b2d238c37d1a4f46f9a",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_podcast_outro_b.mp3"
+  },
+  {
+   "filename": "jingle_news_sting_urgent_soft_a.mp3",
+   "group": "jingle",
+   "prompt": "news sting, urgent but not alarming strings pulse and hit, instrumental, no vocals",
+   "tags_vi": [
+    "tin tức sting",
+    "gấp nhẹ"
+   ],
+   "tags_en": [
+    "news sting",
+    "pulse",
+    "hit"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1496987517,
+   "variant": "a",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.04,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "1f937fd56eb1a0522fe02cfbdd73c78f8e27959bcd3064d1028469bdd934fe6a",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_news_sting_urgent_soft_a.mp3"
+  },
+  {
+   "filename": "jingle_news_sting_urgent_soft_b.mp3",
+   "group": "jingle",
+   "prompt": "news sting, urgent but not alarming strings pulse and hit, instrumental, no vocals",
+   "tags_vi": [
+    "tin tức sting",
+    "gấp nhẹ"
+   ],
+   "tags_en": [
+    "news sting",
+    "pulse",
+    "hit"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 476184385,
+   "variant": "b",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -15.39,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "74e0a0dff48ad0e25a62d657b3371d67b7195ccb2282b1ac02765b894c5131a4",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_news_sting_urgent_soft_b.mp3"
+  },
+  {
+   "filename": "jingle_sport_sting_power_a.mp3",
+   "group": "jingle",
+   "prompt": "sport sting, powerful drum hit and synth brass stab, instrumental, no vocals",
+   "tags_vi": [
+    "thể thao sting",
+    "mạnh"
+   ],
+   "tags_en": [
+    "sport sting",
+    "power",
+    "drums"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 1401101833,
+   "variant": "a",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.02,
+   "true_peak_dbtp": -5.8,
+   "sha256_mp3": "3648346026d6590e2e71369b61fcb2269ceaf86dd5023be8ddc766089a7ac2f8",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_sport_sting_power_a.mp3"
+  },
+  {
+   "filename": "jingle_sport_sting_power_b.mp3",
+   "group": "jingle",
+   "prompt": "sport sting, powerful drum hit and synth brass stab, instrumental, no vocals",
+   "tags_vi": [
+    "thể thao sting",
+    "mạnh"
+   ],
+   "tags_en": [
+    "sport sting",
+    "power",
+    "drums"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 274905247,
+   "variant": "b",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.0,
+   "true_peak_dbtp": -1.96,
+   "sha256_mp3": "1c3f041ee64b0a076a2badb982f2ca8d30143b0d17a70482bbe156852b1b29ab",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_sport_sting_power_b.mp3"
+  },
+  {
+   "filename": "jingle_kids_sting_playful_a.mp3",
+   "group": "jingle",
+   "prompt": "playful kids sting, xylophone bounce and slide whistle feel, instrumental, no vocals",
+   "tags_vi": [
+    "trẻ em sting",
+    "vui"
+   ],
+   "tags_en": [
+    "kids sting",
+    "playful",
+    "xylophone"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 510092554,
+   "variant": "a",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.13,
+   "true_peak_dbtp": -1.49,
+   "sha256_mp3": "e2f11af0391fdf15df985aeed7364718dfae0dc9b95f9789be2e08c737e5f695",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_kids_sting_playful_a.mp3"
+  },
+  {
+   "filename": "jingle_kids_sting_playful_b.mp3",
+   "group": "jingle",
+   "prompt": "playful kids sting, xylophone bounce and slide whistle feel, instrumental, no vocals",
+   "tags_vi": [
+    "trẻ em sting",
+    "vui"
+   ],
+   "tags_en": [
+    "kids sting",
+    "playful",
+    "xylophone"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 2110402785,
+   "variant": "b",
+   "duration_s": 3.0,
+   "loopable": false,
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "6938543837c1e6f29109ecd798667eab3ea5f144bc8ef26190a8920e540aebfc",
+   "bytes": 48812,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_kids_sting_playful_b.mp3"
+  },
+  {
+   "filename": "jingle_luxury_sting_elegant_a.mp3",
+   "group": "jingle",
+   "prompt": "luxury elegant sting, sparse piano, soft strings and gold shimmer, instrumental, no vocals",
+   "tags_vi": [
+    "sang trọng",
+    "thanh lịch"
+   ],
+   "tags_en": [
+    "luxury sting",
+    "elegant",
+    "piano"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 89355212,
+   "variant": "a",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -13.46,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "dbe49cc7db8d70041b7a05f502e1900945793fd466c78825bc96964aa8943d52",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_luxury_sting_elegant_a.mp3"
+  },
+  {
+   "filename": "jingle_luxury_sting_elegant_b.mp3",
+   "group": "jingle",
+   "prompt": "luxury elegant sting, sparse piano, soft strings and gold shimmer, instrumental, no vocals",
+   "tags_vi": [
+    "sang trọng",
+    "thanh lịch"
+   ],
+   "tags_en": [
+    "luxury sting",
+    "elegant",
+    "piano"
+   ],
+   "model": "audiocpp-ace-step",
+   "seed": 26826065,
+   "variant": "b",
+   "duration_s": 4.0,
+   "loopable": false,
+   "lufs": -13.88,
+   "true_peak_dbtp": -1.5,
+   "sha256_mp3": "da4774336424d8aa6cce5416a008e034c8cac14cf5dac173c3a1ed68f55ff3b2",
+   "bytes": 64940,
+   "download_url": "https://raw.githubusercontent.com/babyskill/free-audio-catalog/main/generated/ace-step-v1/audio/jingle_luxury_sting_elegant_b.mp3"
+  }
+ ]
+}

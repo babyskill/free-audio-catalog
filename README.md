@@ -28,6 +28,16 @@ happy/ukulele, corporate, tension, warm) from Mixkit and Pixabay, checked
 2026-12-18; Pixabay picks showed no Content ID shield at check time. The same
 picks are in `catalog.json` under `music_picks` for agents.
 
+## Generated music & jingles (ACE-Step v1)
+
+[`generated/ace-step-v1/`](generated/ace-step-v1/) hosts 144 instrumental
+tracks generated locally with ACE-Step 1.5 Turbo (MIT weights): 96
+background-music loops (30 s) and 48 jingles/stingers, each with prompt,
+Vietnamese + English tags, seed and a direct download URL in
+[`catalog-ace-step-v1.json`](generated/ace-step-v1/catalog-ace-step-v1.json).
+Commercial use of the output relies on the model publisher's statement;
+see the folder README for the exact license note before a major release.
+
 ## Rules that keep a channel safe
 
 - Never use CC BY-NC material, BBC RemArc sounds, or unlicensed meme/movie
